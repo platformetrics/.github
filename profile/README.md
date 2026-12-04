@@ -34,11 +34,11 @@ Platformetrics helps engineering organizations build platform teams that ship fa
 
 Lab repositories from our courses and workshops. Each one is self-contained, with learner-facing setup instructions and workbooks in the repo.
 
-| Repository | Course |
-|---|---|
-| [apo_labs](https://github.com/platformetrics/apo_labs) | Agentic Platform Operations workshop |
-| [oc-201](https://github.com/platformetrics/oc-201) | Cloud Native Platform Engineering |
-| [oc-210](https://github.com/platformetrics/oc-210) | Developer Portals and Self-Service Onboarding |
+| Repository | Course | Access |
+|---|---|---|
+| [apo_labs](https://github.com/platformetrics/apo_labs) | Agentic Platform Operations workshop | Public |
+| oc-201 | ChoreoLabs OpenChoreo Course: Cloud Native Platform Engineering | Enrolled learners |
+| oc-210 | ChoreoLabs OpenChoreo Course: Developer Portals and Self-Service Onboarding | Enrolled learners |
 
 ## Who we are
 
