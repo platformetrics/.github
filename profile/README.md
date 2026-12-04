@@ -27,6 +27,7 @@ Platformetrics helps engineering organizations build platform teams that ship fa
 
 | Repository | What it does |
 |---|---|
+| [platform-roi](https://github.com/platformetrics/platform-roi) | Platform Engineering ROI Calculator: models the costs, benefits, risks and ROI of platform strategies over multiple years, as a web calculator or an MCP server for AI assistants |
 | [platformetrics-portal-iq](https://github.com/platformetrics/platformetrics-portal-iq) | Portal IQ: helps you pick the right developer portal for your requirements |
 
 ## Hands-on labs
